@@ -64,45 +64,21 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-AIClipMaker.net provides an AI-powered video clipping service that lets users upload long footage and automatically generates highlight reels. Users can add up to ten videos, receive a draft reel on a free board, edit it, and render the final MP4 in common aspect ratios. The platform offers a REST API documented at /docs with API-key authentication and a remote MCP at /mcp using OAuth.
+AIClipMaker.net provides an online service that lets users upload long video footage and automatically generates short highlight reels. The platform uses AI to score candidate clips, offers a free editing board where users can tweak selections, and then renders the final video in common formats such as MP4 (16:9 or 9:16). It supports up to ten video inputs per project, offers credit‑based pricing, and includes a REST API for programmatic clip generation and management.
 
-**Areas:** Company · Video · AI · HighlightReel · Media
+**Areas:** Company · AI · Video · Editing · Highlight
 
 ## AIClipMaker.net on APIs.io
 
 Everything profiled for AIClipMaker.net is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/aiclipmaker-net/](https://apis.io/providers/aiclipmaker-net/)** — or go straight to one of the APIs or properties below.
 
-### APIs (2)
+### APIs (1)
 
-- [AIClipMaker API](https://apis.io/apis/aiclipmaker-net/aiclipmaker-api/) — REST API for uploading videos, analyzing, editing boards, and rendering highlight reels. Authenticated via API key header.
-- [AIClipMaker.net API](https://apis.io/apis/aiclipmaker-net/aiclipmaker-net-api/) — AIClipMaker.net API as documented publicly. Contract generated from the documentation by API Evangelist (2026-12-06); not the provider's own document.
+- [AIClipMaker API](https://apis.io/apis/aiclipmaker-net/aiclipmaker-api/) — Programmatic access to upload videos, analyze clips, edit boards, and render highlight reels. Authenticated via API key.
 
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
-
-#### JSON Schema (6)
-
-The data models the API reads and writes.
-
-- [GetApiReelsProjectsResponse](https://apis.io/schemas/aiclipmaker-net/aiclipmaker-net-get-api-reels-projects-response/)
-- [PostApiReelsBatchRequest](https://apis.io/schemas/aiclipmaker-net/aiclipmaker-net-post-api-reels-batch-request/)
-- [PostApiReelsBatchResponse](https://apis.io/schemas/aiclipmaker-net/aiclipmaker-net-post-api-reels-batch-response/)
-- [PostApiReelsProjectsRequest](https://apis.io/schemas/aiclipmaker-net/aiclipmaker-net-post-api-reels-projects-request/)
-- [PostApiReelsProjectsResponse](https://apis.io/schemas/aiclipmaker-net/aiclipmaker-net-post-api-reels-projects-response/)
-- [PostApiReelsRendersRequest](https://apis.io/schemas/aiclipmaker-net/aiclipmaker-net-post-api-reels-renders-request/)
-
-#### JSON-LD (1)
-
-Linked-data contexts for the provider's vocabulary.
-
-- [Aiclipmaker Net Context](https://apis.io/jsonld/aiclipmaker-net/aiclipmaker-net-context/)
-
-#### Governance rules (1)
-
-Spectral rulesets for the provider's contracts.
-
-- [AIClipMaker.net API Rules](https://apis.io/rules/aiclipmaker-net/aiclipmaker-net-rules/)
 
 #### Security (1)
 
@@ -129,22 +105,22 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 45.9** — developing · rubric 0.27.0 · scored 2026-12-07
+**Kin Score 18.6** — emerging · rubric 0.30.0 · scored 2026-12-07
 
 | Facet | Score |
 |---|---|
-| Discoverability | 66.1 |
-| Contract quality | 55.2 |
-| Contract governance | 79.1 |
+| Discoverability | 64.3 |
+| Contract quality | 0.0 |
+| Contract governance | 0.0 |
 | Operational transparency | 0.0 |
 | Developer ergonomics | 14.3 |
-| Access clarity | 60.0 |
+| Access clarity | 48.5 |
 
-**Agent readiness 36.1** — agent-ready
+**Agent readiness 24.2** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
-| Spec Presence | yes |
+| Spec Presence | — |
 | Agentic Access | — |
 | Reversibility Documented | — |
 | MCP Server | documented (partial credit) |
@@ -155,7 +131,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Rate Limit Signal | — |
 | Event Surface Described | — |
 | Agent Skills | — |
-| Well Known Catalog | — |
+| Well Known Catalog | yes |
 | Consent Identity | — |
 | Agent Card | — |
 | Dry Run Mode | — |
@@ -164,10 +140,14 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Dynamic Client Registration | yes |
 | Agentic Commerce | — |
 | Pagination Ratio | na |
-| Operation Distinctiveness | distinct |
+| Operation Distinctiveness | na |
 | MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 22.7** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 12.7** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/aiclipmaker-net/](https://apis.io/providers/aiclipmaker-net/).
 
